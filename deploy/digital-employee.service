@@ -1,0 +1,18 @@
+[Unit]
+Description=Feishu digital employee (Claude Code)
+After=network-online.target
+
+[Service]
+# 改成你的仓库路径
+WorkingDirectory=%h/feishu-digital-employee
+ExecStart=/usr/bin/node src/main.mjs
+# claude 常装在 ~/.local/bin，服务环境里默认没有
+Environment=PATH=%h/.local/bin:/usr/local/bin:/usr/bin:/bin
+# 无论怎么退出都拉起；处理到一半被停的消息留在 data/inbox/processing，重启后重新处理
+Restart=always
+RestartSec=5
+StandardOutput=append:%h/feishu-digital-employee/data/run.log
+StandardError=append:%h/feishu-digital-employee/data/run.log
+
+[Install]
+WantedBy=default.target

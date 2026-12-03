@@ -1,0 +1,23 @@
+{
+ "owner": {
+  "name": "【主人称呼】",
+  "open_id": "【主人的飞书 open_id】"
+ },
+ "feishu": {
+  "source": "ws",
+  "app_id": "",
+  "app_secret": "",
+  "relayConfig": "",
+  "inboxDir": "data/inbox"
+ },
+ "maxConcurrent": 3,
+ "continueWindowMin": 30,
+ "sessionTtlDays": 7,
+ "turnTimeoutMin": 20,
+ "model": "",
+ "claudePath": "",
+ "mcpFrom": "~/.claude.json",
+ "mcpServers": [],
+ "skills": [],
+ "extraDirs": []
+}

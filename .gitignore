@@ -1,0 +1,5 @@
+node_modules/
+config.json
+data/
+employee/memory/groups/*.md
+employee/memory/people/*.md
